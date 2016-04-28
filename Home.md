@@ -1,8 +1,14 @@
-simpleGestures Development wiki
+# バグトラック
+
+
+
+***
 
 # Chrome extension 仕様/API
 公式リファレンス：API一覧
 https://developer.chrome.com/extensions/api_index
+
+***
 
 ## 機能ごとの実装方法など
 
