@@ -1,9 +1,3 @@
-# バグトラック
-
-
-
-***
-
 # Chrome extension 仕様/API
 公式リファレンス：API一覧
 https://developer.chrome.com/extensions/api_index
